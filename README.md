@@ -10,6 +10,8 @@
 
 <div dir="rtl">
 
+**Madar Technology builds Arabic-first business software: ten complete systems and eleven websites, live today.**
+
 كل لينك تحت حي — افتحه من موبايلك وجرّبه. نفس اللي بتشوفه هو اللي بتستلمه، مش صورة.
 
 **صفحة الأعمال (لينك واحد لكل حاجة):** https://dr-alaa-portfolio.pages.dev
@@ -24,6 +26,10 @@
 | مَدار سنتر | مجموعات وطلاب ومواعيد حصص، حضور واشتراكات ومتأخرات، وإيصال لكل طالب | https://madar-center.pages.dev |
 | مَدار POS | بيع سريع بالباركود، أصناف ومخزون، ووردية ودرج نقدية وتقرير إقفال | https://madar-pos.pages.dev |
 | مَدار كلينك | مواعيد وملفات مرضى وروشتات ومدفوعات، ولوحة للسكرتارية وشاشة للطبيب | https://madar-clinic-system.pages.dev |
+| مَدار مخازن | أصناف بالمتر والشيكارة والطن، حركة وارد وصادر، عرض سعر مطبوع، وتنبيه للأصناف اللي تحت الحد | https://madar-materials.surge.sh |
+| مَدار مطعم | منيو بالأقسام، طلبات طاولات ودليفري، وإيراد اليوم في شاشة واحدة | https://madar-restaurant.surge.sh |
+| مَدار محاسبة | فواتير بعميلها وضريبتها، مدفوعات متسجلة، وملخص للمفوتر والمحصل والربح | https://madar-accounting.surge.sh |
+| مَدار مدرسة | طلاب ومجموعات، حضور يومي، مصاريف شهرية ومين ما دفعش، ودرجات | https://madar-school.surge.sh |
 
 ## مواقع جاهزة (أعمال لعملاء)
 
@@ -75,7 +81,7 @@
 
 Every link above is live. Open any of them on your phone and try it.
 
-- Six full systems: ERP, delivery, salon, teaching centre, point of sale, clinic.
+- Ten full systems: ERP, delivery, salon, teaching centre, point of sale, clinic, building materials, restaurant, accounting, school.
 - Ten ready sites and tools: store, restaurant, real estate, cars, gym, clinic site, course platform, booking, a game and a code-review report.
 - One config file per project: name, photos, prices and colours, no code.
 
