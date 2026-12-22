@@ -8,13 +8,13 @@
 
 [![مَدار — إعلان](media/madar-ad-square.png)](media/madar-ad-square.png)
 
-**[▶ شاهد التريلر (٢٥ ثانية)](media/madar-trailer.mp4)** · [نسخة الستوري](media/madar-ad-story.png)
+**[▶ شاهد التريلر (٢٥ ثانية)](https://www.youtube.com/shorts/KP1DLa6pr90)** · [نسخة الستوري](media/madar-ad-story.png) · [MP4](media/madar-trailer.mp4)
 
 </div>
 
 <div dir="rtl">
 
-**Madar Technology builds Arabic-first business software: ten complete systems and eleven websites, live today.**
+**Madar Technology builds Arabic-first business software: complete systems and ready websites, live today.**
 
 كل لينك تحت حي — افتحه من موبايلك وجرّبه. نفس اللي بتشوفه هو اللي بتستلمه، مش صورة.
 
@@ -85,8 +85,8 @@
 
 Every link above is live. Open any of them on your phone and try it.
 
-- Ten full systems: ERP, delivery, salon, teaching centre, point of sale, clinic, building materials, restaurant, accounting, school.
-- Ten ready sites and tools: store, restaurant, real estate, cars, gym, clinic site, course platform, booking, a game and a code-review report.
+- Full systems: ERP, delivery, salon, teaching centre, point of sale, clinic, building materials, restaurant, accounting, school.
+- Ready sites and tools: store, restaurant, real estate, cars, gym, clinic site, course platform, booking, a game and a code-review report.
 - One config file per project: name, photos, prices and colours, no code.
 
 **Work page:** https://dr-alaa-portfolio.pages.dev · **WhatsApp:** [+20 103 293 1800](https://wa.me/201032931800) · **Email:** alaanour3293@gmail.com
@@ -94,4 +94,5 @@ Every link above is live. Open any of them on your phone and try it.
 All the code here is written by me, and every project builds with Node and no external libraries.
 
 </div>
+
 
