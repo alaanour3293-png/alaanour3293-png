@@ -32,6 +32,7 @@
 | جيم نبض | حصص وجدول أسبوعي ومدربين واشتراكات وحجز تجريبي | https://nabd-gym-demo.pages.dev |
 | عيادة جلدية | صفحة لكل خدمة، حالات قبل وبعد، وحجز على واتساب | https://ehab-clinic-demo.pages.dev |
 | أكاديمية المسار | كورسات ومحاضرات، دخول طالب وأدمن، وتفعيل بعد الدفع | https://platform-kit-demo.pages.dev |
+| عيادة مَدار التجريبية | نظام حجز كامل: مواعيد متاحة، تذكير تلقائي، ملف لكل مريض، ولوحة للعيادة — جرّبه من الآخر | https://madar-clinic-demo.pages.dev |
 | موقعي الشخصي | السيرة والأعمال في لينك واحد بدل ملف PDF | https://dr-alaa-ali.pages.dev |
 
 ## طريقة الشغل
@@ -78,6 +79,7 @@ Every demo is a complete site you can open on your phone and try, and each one i
 | Nabd Fitness | Classes, weekly schedule, coaches, membership, trial booking | https://nabd-gym-demo.pages.dev |
 | Dermatology clinic | A page per service, before-and-after cases, WhatsApp booking | https://ehab-clinic-demo.pages.dev |
 | Al Masar Academy | Courses and lectures, student and admin logins, activation after payment | https://platform-kit-demo.pages.dev |
+| Madar Clinic (demo) | A working booking system: live slots, automatic reminder, a file per patient, a clinic dashboard | https://madar-clinic-demo.pages.dev |
 | My own site | CV and work in one link instead of a PDF | https://dr-alaa-ali.pages.dev |
 
 ### How it works
