@@ -6,6 +6,10 @@
 
 **مواقع وأنظمة كاملة بالعربي أولًا، وبإنجليزي بضغطة. الموقع من نماذجنا بيتسلم في ٢٤ ساعة.**
 
+[![مَدار — إعلان](media/madar-ad-square.png)](media/madar-ad-square.png)
+
+**[▶ شاهد التريلر (٢٥ ثانية)](media/madar-trailer.mp4)** · [نسخة الستوري](media/madar-ad-story.png)
+
 </div>
 
 <div dir="rtl">
@@ -90,3 +94,4 @@ Every link above is live. Open any of them on your phone and try it.
 All the code here is written by me, and every project builds with Node and no external libraries.
 
 </div>
+
