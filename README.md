@@ -75,7 +75,7 @@
 - **واتساب:** [0103 293 1800](https://wa.me/201032931800)
 - **صفحة الأعمال:** https://dr-alaa-portfolio.pages.dev
 - **الإيميل:** alaanour3293@gmail.com
-- **كفر الشيخ، مصر**
+- **مصر**
 
 ---
 
@@ -91,7 +91,6 @@ Every link above is live. Open any of them on your phone and try it.
 
 **Work page:** https://dr-alaa-portfolio.pages.dev · **WhatsApp:** [+20 103 293 1800](https://wa.me/201032931800) · **Email:** alaanour3293@gmail.com
 
-All the code here is written by me, and every project builds with Node and no external libraries.
+Every project here is built in-house and ships with Node and no external libraries.
 
 </div>
-
